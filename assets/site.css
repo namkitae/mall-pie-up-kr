@@ -300,9 +300,12 @@ button{background:none;border:0;cursor:pointer}
  .logo b{font-size:21px}
  .sch input{width:80px}
  .hero{aspect-ratio:4/5}
- .sl .cp{left:20px;right:20px;top:auto;bottom:60px;transform:none;background:rgba(255,255,255,.72);padding:18px;backdrop-filter:blur(4px)}
- .cp h2{font-size:24px}.cp p{font-size:13px}
- .bt{margin-top:14px}
+ .sl img{object-position:center top}
+ .sl .cp{left:16px;right:16px;top:auto;bottom:46px;transform:none;background:rgba(255,255,255,.78);padding:16px 18px;backdrop-filter:blur(4px)}
+ .cp span{font-size:12px}
+ .cp h2{font-size:22px;margin:4px 0 0}.cp p{display:none}
+ .bt{margin-top:12px}
+ .cp .ob{padding:9px 16px}
  .hero .ar{display:none}
  .dots{right:auto;left:20px;bottom:24px}.pz{right:20px}
  .trk li{flex-basis:50%}

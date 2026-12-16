@@ -11,7 +11,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = "https://mall.pie-up.kr"
 SITE = "가치 × 파이업 MALL"
 ORG = "가치부업멘토팀"
-VER = "20261216e"
+VER = "20261216f"
 E = html.escape
 SHOP = "https://shop.pie-up.kr"
 
