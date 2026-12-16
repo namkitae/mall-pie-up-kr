@@ -31,9 +31,9 @@ button{background:none;border:0;cursor:pointer}
 .gnb .mega{display:none}
 @media (min-width:1001px){
  .gnb:hover .mega,.gnb:focus-within .mega{display:block}
- .gnb .mega{position:absolute;left:0;right:0;top:100%;background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);box-shadow:0 10px 20px rgba(0,0,0,.04);height:190px}
+ .gnb .mega{position:absolute;left:0;right:0;top:100%;background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);box-shadow:0 10px 20px rgba(0,0,0,.04);height:var(--mega-h,290px)}
  .gnb>ul>li>a:hover{color:var(--gold2)}
- .gnb:hover>ul>li>ul,.gnb:focus-within>ul>li>ul{display:block;position:absolute;top:100%;left:24px;white-space:nowrap;padding-top:20px;z-index:3;font-size:13px;color:var(--sub);line-height:2.1}
+ .gnb:hover>ul>li>ul,.gnb:focus-within>ul>li>ul{display:block;position:absolute;top:100%;left:24px;white-space:nowrap;padding:20px 0 24px;z-index:3;font-size:13px;color:var(--sub);line-height:28px}
  .gnb>ul>li>ul a:hover{color:var(--ink);text-decoration:underline}
 }
 /* hero */

@@ -6,6 +6,25 @@
   var hd = $(".hd"), mb = $(".mb");
   if (mb) mb.addEventListener("click", function () { hd.classList.toggle("open"); });
 
+  // 메가메뉴: 하위 메뉴가 겹치지 않게 칸 너비를 맞춤(흰 바탕 높이는 build.py가 가장 긴 목록 기준으로 지정)
+  function megaFit() {
+    var gnb = $(".gnb"); if (!gnb) return;
+    var lis = $$(".gnb>ul>li");
+    if (window.innerWidth <= 1000) { lis.forEach(function (li) { li.style.minWidth = ""; }); return; }
+    var GAP = 40;
+    lis.forEach(function (li) {
+      var ul = $("ul", li); if (!ul) return;
+      li.style.minWidth = "";
+      ul.style.visibility = "hidden"; ul.style.display = "block";
+      var need = ul.offsetWidth + 24 + GAP;                 // 왼쪽 여백 24px + 다음 칸까지 띄울 간격
+      ul.style.display = ""; ul.style.visibility = "";
+      if (need > li.offsetWidth) li.style.minWidth = need + "px";
+    });
+  }
+  megaFit();
+  window.addEventListener("resize", megaFit);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(megaFit);
+
   // 히어로 슬라이더
   var hero = $(".hero");
   if (hero) {

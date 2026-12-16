@@ -11,7 +11,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = "https://mall.pie-up.kr"
 SITE = "가치 × 파이업 MALL"
 ORG = "가치부업멘토팀"
-VER = "20261216d"
+VER = "20261216e"
 E = html.escape
 SHOP = "https://shop.pie-up.kr"
 
@@ -140,8 +140,10 @@ def head(title, desc, path, og="/assets/img/og.jpg", extra=None, robots="index,f
 <meta name="robots" content="{robots}"><link rel="canonical" href="{url}">
 <meta property="og:type" content="website"><meta property="og:site_name" content="{SITE}"><meta property="og:title" content="{E(title)}">
 <meta property="og:description" content="{E(desc)}"><meta property="og:url" content="{url}"><meta property="og:image" content="{og if og.startswith('http') else BASE + og}">
-<meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#ffffff">
+<meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#2a2a2a">
 <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="/app-mall.webmanifest"><link rel="apple-touch-icon" href="/assets/icon/mall-180.png"><meta name="apple-mobile-web-app-title" content="파이업 MALL">
+<script>addEventListener('beforeinstallprompt',function(e){{e.preventDefault();window.__a2hsDeferred=e}})</script>
 <link rel="preconnect" href="https://cdn.jsdelivr.net"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500&family=Cormorant+Garamond:wght@500;600&display=swap">
@@ -157,7 +159,7 @@ def header():
 <div class="ur"><a href="/customer/">구입처 안내</a><span></span><form class="sch" action="/product/" role="search"><input name="q" placeholder="제품 검색" aria-label="제품 검색"><button aria-label="검색">{ICON["search"]}</button></form></div></div>
 <div class="logo"><a href="/" aria-label="{SITE} 홈"><b>GACHI <i>×</i> PIE-UP</b><small>가치 × 파이업 MALL</small></a></div>
 <button class="mb" aria-label="메뉴 열기">{ICON["menu"]}</button>
-<nav class="gnb" aria-label="주 메뉴"><ul class="wrap">{gnb}</ul><div class="mega"></div></nav></header><main>'''
+<nav class="gnb" aria-label="주 메뉴" style="--mega-h:{max(len(s) for _, _, s in NAV) * 28 + 56}px"><ul class="wrap">{gnb}</ul><div class="mega"></div></nav></header><main>'''
 
 
 def footer():
@@ -169,7 +171,9 @@ def footer():
 <p>이 사이트는 가치부업멘토팀이 운영하는 파이업 제품 안내 사이트이며, 파이업 공식 사이트가 아닙니다. 구매 버튼은 가치부업멘토팀의 파이업 소개 링크로 연결되며 소개 적립이 발생할 수 있습니다. 결제 금액은 공식몰과 같습니다.
 판매·결제·배송·교환·환불은 파이업 공식몰(주식회사 제이비엠파트너스)에서 진행합니다. 후기는 공식몰 '구매 확인' 후기 원문 발췌(닉네임 공식몰 마스킹)이며 사용감에는 개인차가 있습니다. 일부 이미지는 AI로 만든 연출 이미지입니다.</p>
 <p>문의 <a href="{KAKAO}" target=_blank rel=noopener>카카오톡 채널 가치부업멘토팀</a> · © 2026 가치부업멘토팀</p></div></footer>
-<a class="top" href="#" aria-label="맨 위로">{ICON["up"]}</a><script src="/assets/site.js?v={VER}" defer></script></body></html>'''
+<a class="top" href="#" aria-label="맨 위로">{ICON["up"]}</a><script src="/assets/site.js?v={VER}" defer></script>
+<script>window.A2HS_CONF={{name:"가치 × 파이업 MALL",short:"파이업 MALL",color:"#2a2a2a",icon:"https://mall.pie-up.kr/assets/icon/mall-180.png",sw:"/sw.js"}}</script>
+<script src="/assets/a2hs.js?v={VER}" defer></script></body></html>'''
 
 
 def write(path, s):
