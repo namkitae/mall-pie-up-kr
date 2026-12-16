@@ -83,6 +83,12 @@ def product(slug):
     return d
 
 
+def stamp(n, soldout):
+    """사이트가 화면에 보여 줄 '마지막 확인 시각'(매 실행마다 갱신, 작은 파일 하나만 바뀜)"""
+    st = {"checked": datetime.now(KST).strftime("%Y-%m-%d %H:%M"), "products": n, "soldout": soldout}
+    json.dump(st, open(os.path.join(os.path.dirname(HERE), "status.json"), "w", encoding="utf-8"), ensure_ascii=False)
+
+
 def main():
     items = shop_list()
     if len(items) < 8:
@@ -94,6 +100,7 @@ def main():
             print("skip", it["slug"], e)
             it["skip"] = True
     items = [i for i in items if not i.get("skip") and i.get("thumb")]
+    stamp(len(items), [i["slug"] for i in items if i.get("soldout")])
     old = {}
     if os.path.exists(OUT):
         old = json.load(open(OUT, encoding="utf-8"))

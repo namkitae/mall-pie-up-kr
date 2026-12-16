@@ -114,6 +114,11 @@
   window.addEventListener("scroll", function () { top.classList.toggle("show", window.scrollY > 500); }, { passive: true });
   top.addEventListener("click", function (e) { e.preventDefault(); window.scrollTo({ top: 0, behavior: "smooth" }); });
 
+  // 공식몰 마지막 확인 시각(1시간마다 갱신되는 status.json)
+  fetch("/status.json", { cache: "no-store" }).then(function (r) { return r.ok ? r.json() : null; }).then(function (s) {
+    if (s && s.checked) $$(".chk").forEach(function (e) { e.textContent = s.checked; });
+  }).catch(function () {});
+
   // 영상: 화면에 보일 때만 재생
   $$("video[autoplay]").forEach(function (v) {
     if (!("IntersectionObserver" in window)) return;

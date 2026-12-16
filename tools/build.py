@@ -11,7 +11,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = "https://mall.pie-up.kr"
 SITE = "가치 × 파이업 MALL"
 ORG = "가치부업멘토팀"
-VER = "20261216a"
+VER = "20261216b"
 E = html.escape
 SHOP = "https://shop.pie-up.kr"
 
@@ -163,7 +163,7 @@ def footer():
     brand = "".join(f'<li><a href="/brand/{c}/">{e}</a></li>' for c, k, e, d in LINES)
     return f'''</main><footer class="ft"><div class="wrap"><div class="ft1"><a href="/customer/faq/">자주 묻는 질문</a><a href="/about/">팀 소개</a><a href="/customer/">구입처 안내</a>
 <div class="dd"><button>BRAND SITE</button><ul>{brand}</ul></div><div class="dd"><button>FAMILY SITE</button><ul>{fam}</ul></div></div>
-<p class="sync">제품·가격·품절 정보는 파이업 공식몰을 <b>1시간마다</b> 확인해 바뀐 내용을 반영합니다 · 마지막 변경 반영 {E(AS_OF)} (KST)</p>
+<p class="sync">제품·가격·품절 정보는 파이업 공식몰을 <b>1시간마다</b> 확인해 바뀐 내용을 반영합니다 · 마지막 확인 <b class="chk">{E(AS_OF)}</b> (KST)</p>
 <p>이 사이트는 가치부업멘토팀이 운영하는 파이업 제품 안내 사이트이며, 파이업 공식 사이트가 아닙니다. 구매 버튼은 가치부업멘토팀의 파이업 소개 링크로 연결되며 소개 적립이 발생할 수 있습니다. 결제 금액은 공식몰과 같습니다.
 판매·결제·배송·교환·환불은 파이업 공식몰(주식회사 제이비엠파트너스)에서 진행합니다. 후기는 공식몰 '구매 확인' 후기 원문 발췌(닉네임 공식몰 마스킹)이며 사용감에는 개인차가 있습니다. 일부 이미지는 AI로 만든 연출 이미지입니다.</p>
 <p>문의 <a href="{KAKAO}" target=_blank rel=noopener>카카오톡 채널 가치부업멘토팀</a> · © 2026 가치부업멘토팀</p></div></footer>
@@ -307,7 +307,7 @@ def product(p):
     body = f'''{finder(cur_line=p["cat"])}<section class="pd wrap"><div class="pname"><span>{e}</span><h1>{E(p["name"])}</h1><i>◇</i></div>
 <div class="pg2"><div class="pv{" out" if p["soldout"] else ""}"><img src="{pimg(p)}" alt="{E(p["name"])}" fetchpriority="high">{"<em>품절</em>" if p["soldout"] else ""}</div>
 <div class="pi"><p class="one">{E(p["sub"])}</p>{price_html(p, True)}<p class="rt">{("★ " + E(p["rating"]) + " · 공식몰 후기 " + format(p["count"], ",") + "개") if p["count"] else "공식몰 신규 제품"}</p>
-<dl><dt>재고</dt><dd>{stock}</dd><dt>확인 시각</dt><dd>{E(AS_OF)} 반영 · 1시간마다 확인</dd><dt>구매처</dt><dd>파이업 공식몰 (결제 금액 동일)</dd></dl>
+<dl><dt>재고</dt><dd>{stock}</dd><dt>확인 시각</dt><dd><span class="chk">{E(AS_OF)}</span> · 1시간마다 확인</dd><dt>구매처</dt><dd>파이업 공식몰 (결제 금액 동일)</dd></dl>
 {btn}<a class="cs" href="{KAKAO}" target=_blank rel=noopener>카톡으로 상담하기</a>{set_note}
 <p class="disc">구매 버튼은 가치부업멘토팀의 파이업 소개 링크입니다. 판매·결제·배송·환불은 공식몰에서 진행됩니다.</p>
 <div class="with"><h3>함께 보면 좋은 제품</h3><ul>{with_}</ul></div></div></div></section>
