@@ -11,7 +11,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = "https://mall.pie-up.kr"
 SITE = "가치 × 파이업 MALL"
 ORG = "가치부업멘토팀"
-VER = "20261216b"
+VER = "20261216c"
 E = html.escape
 SHOP = "https://shop.pie-up.kr"
 
@@ -312,7 +312,7 @@ def product(p):
 <p class="disc">구매 버튼은 가치부업멘토팀의 파이업 소개 링크입니다. 판매·결제·배송·환불은 공식몰에서 진행됩니다.</p>
 <div class="with"><h3>함께 보면 좋은 제품</h3><ul>{with_}</ul></div></div></div></section>
 <section class="tabs wrap"><nav><a href="#info" class="on">제품특징</a><a href="#detail">공식 상세정보</a><a href="#review">구매 후기 ({len(rv)})</a><a href="#guide">구매 안내</a></nav>
-<div id="info" class="tb"><div class="ic"><span class="ico">{E(p["kind"])}</span><span class="ico">{E(p["step"].split(" ", 1)[1])}</span></div>
+<div id="info" class="tb"><div class="ic">{"".join(f'<span class="ico">{E(x)}</span>' for x in dict.fromkeys([p["kind"], p["step"].split(" ", 1)[1], LN[p["cat"]][0]]))}</div>
 <div class="tx"><b>{e}</b><h2>{E(p["name"])}</h2><i></i><p class="lead">{E(p["sub"])}</p><p>{E(p["about"])}</p><table class="spec">{spec_h}</table></div></div>
 <div id="detail" class="tb"><h2 class="th2">공식 상세정보</h2><p class="src">아래 이미지는 파이업 공식몰 상세정보 원문입니다. 효능·성분 표기는 공식몰 기준입니다.</p><div class="cuts">{cuts or "<p class=none>공식 상세 이미지가 없습니다. 공식몰에서 확인하세요.</p>"}</div></div>
 <div id="review" class="tb"><h2 class="th2">공식몰 구매 후기</h2><p class="src">공식몰 '구매 확인' 후기 원문 발췌 · 닉네임 공식몰 마스킹 · 사용감에는 개인차가 있습니다.</p>{rvsec}
