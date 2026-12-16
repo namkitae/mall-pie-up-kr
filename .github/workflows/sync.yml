@@ -1,0 +1,48 @@
+name: 공식몰 동기화 (제품·가격·품절·후기·상세) — 1시간마다
+
+on:
+  schedule:
+    - cron: "23 * * * *"   # 매시 23분(UTC 기준 매시간 = KST 매시간)
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "tools/build.py"
+      - "tools/data.py"
+      - "tools/photos.py"
+      - "tools/sync.py"
+      - ".github/workflows/sync.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests beautifulsoup4 pillow
+      - name: 공식몰 읽기
+        run: python tools/sync.py
+      - name: 사이트 다시 만들기
+        run: python tools/build.py
+      - name: 후기 사진 정리(회전·HDR 깜박임 보정)
+        run: python tools/photos.py
+      - name: 정리된 사진으로 다시 만들기
+        run: python tools/build.py
+      - name: 바뀐 내용만 커밋
+        run: |
+          git config user.name "mall-sync-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "변경 없음"; exit 0; fi
+          git commit -m "공식몰 자동 동기화 $(TZ=Asia/Seoul date '+%Y-%m-%d %H:%M')"
+          git push
