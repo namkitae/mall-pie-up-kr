@@ -11,7 +11,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = "https://mall.pie-up.kr"
 SITE = "가치 × 파이업 MALL"
 ORG = "가치부업멘토팀"
-VER = "20261216c"
+VER = "20261216d"
 E = html.escape
 SHOP = "https://shop.pie-up.kr"
 
@@ -193,7 +193,7 @@ def card(p, eager=False):
     q = " ".join([p["name"], p["line"], p["kind"], p["sub"]]).lower()
     return (f'<li class="card" data-line="{p["cat"]}" data-kind="{E(p["kind"])}" data-step="{E(p["step"])}" data-new="{1 if p.get("badge") == "NEW" else 0}" data-q="{E(q)}">'
             f'<a href="/p/{p["slug"]}/"><div class="th{" out" if p["soldout"] else ""}"><img src="{pimg(p)}" alt="{E(p["name"])}" loading="{"eager" if eager else "lazy"}">{flags}</div>'
-            f'<span class="ln">{E(LN[p["cat"]][2])}</span><strong>{E(p["name"])}</strong><span class="sb">{E(p["sub"])}</span>{price_html(p)}{star}</a></li>')
+            f'<span class="ln">{E(LN[p["cat"]][1])}</span><strong>{E(p["name"])}</strong><span class="sb">{E(p["sub"])}</span>{price_html(p)}{star}</a></li>')
 
 
 def finder(cur_line="", cur_kind="", cur_step=""):
@@ -327,7 +327,7 @@ def product(p):
 
 def bestseller():
     best = sorted([p for p in P if p["count"]], key=lambda x: -x["count"])[:9]
-    cells = "".join(f'<a class="bs b{i}" href="/p/{p["slug"]}/"><img src="{pimg(p)}" alt="{E(p["name"])}" loading="{"eager" if i < 3 else "lazy"}"><div><span>No.{i + 1} {E(LN[p["cat"]][2])}</span><b>{E(p["name"])}</b><small>후기 {p["count"]:,} · ★ {E(p["rating"])}{" · 품절" if p["soldout"] else ""}</small></div></a>' for i, p in enumerate(best))
+    cells = "".join(f'<a class="bs b{i}" href="/p/{p["slug"]}/"><img src="{pimg(p)}" alt="{E(p["name"])}" loading="{"eager" if i < 3 else "lazy"}"><div><span>No.{i + 1} {E(LN[p["cat"]][1])}</span><b>{E(p["name"])}</b><small>후기 {p["count"]:,} · ★ {E(p["rating"])}{" · 품절" if p["soldout"] else ""}</small></div></a>' for i, p in enumerate(best))
     write("/bestseller/", head("베스트셀러 | 가치 × 파이업 MALL", "파이업 공식몰 구매 후기가 많은 순으로 정리한 룰루뷰 베스트셀러", "/bestseller/", extra=[crumbs([("홈", "/"), ("베스트셀러", "/bestseller/")])])
           + header() + subvis("BESTSELLER", "공식몰 후기가 많은 순", f"공식몰 후기 수 기준 · {AS_OF} 반영") + f'<section class="wrap bsg">{cells}</section>' + footer())
 
