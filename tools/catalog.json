@@ -1,6 +1,22 @@
 {
- "as_of": "2026-12-18 01:44",
+ "as_of": "2026-12-18 15:47",
  "products": [
+  {
+   "slug": "spicule-500shot-5plus1",
+   "line": "기획 · 5+1 (모두 6개)",
+   "name": "룰루뷰 스피큘 500샷 5+1 출시기념팩",
+   "sub": "5개 값으로 6개 · 출시기념",
+   "price": 340000,
+   "orig": 408000,
+   "soldout": false,
+   "thumb": "thumb.jpg",
+   "detail": [
+    "d01.jpg"
+   ],
+   "count": 0,
+   "rating": "",
+   "reviews": []
+  },
   {
    "slug": "pack-peel",
    "line": "크리에이터 세트 · 딥 클렌저 + 케어 필링젤 + 스피큘 앰플 + AI 2종",
