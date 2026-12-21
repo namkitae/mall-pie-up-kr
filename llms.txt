@@ -1,6 +1,6 @@
 # 가치 × 파이업 MALL
 
-> 가치부업멘토팀이 운영하는 파이업(pie-up.com) 룰루뷰 제품 안내 MALL. 파이업 공식 사이트가 아니며 판매·결제·배송·환불은 파이업 공식몰에서 진행. 가격·품절은 공식몰을 1시간마다 확인해 반영(마지막 변경 2026-12-20 22:33).
+> 가치부업멘토팀이 운영하는 파이업(pie-up.com) 룰루뷰 제품 안내 MALL. 파이업 공식 사이트가 아니며 판매·결제·배송·환불은 파이업 공식몰에서 진행. 가격·품절은 공식몰을 1시간마다 확인해 반영(마지막 변경 2026-12-21 11:21).
 
 ## 제품
 - [엔케이셀 리본 크림](https://mall.pie-up.kr/p/nkcell-reborn-cream/): 시어버터와 식물성 오일을 담은 묵직한 고영양 크림 — 100,000원
@@ -9,8 +9,8 @@
 - [엔케이셀 스킨 트렌스포밍 세럼](https://mall.pie-up.kr/p/nkcell-serum/): 피부에 부드럽게 밀착되는 세럼 — 68,000원
 - [룰루뷰 딥포어 버블샷 스피큘 앰플](https://mall.pie-up.kr/p/bubble-shot-ampoule/): 미세 버블과 스피큘을 담은 앰플 — 42,000원
 - [기초 주름케어 크리에이터 세트](https://mall.pie-up.kr/p/starter-pack/): 구성: 3종세트 + AI 프로그램 2종 — 365,000원
-- [엔케이 유브이 엑티브 톤업 선크림](https://mall.pie-up.kr/p/uv-tone-up-sun/): [미백·주름개선·자외선차단 기능성] 가벼운 로션 타입 — 52,000원
 - [엔케이셀 엑티브 부스터](https://mall.pie-up.kr/p/nkcell-booster/): 촉촉하고 산뜻하게 흡수되는 첫 단계 부스터 — 52,000원 / 품절
+- [엔케이 유브이 엑티브 톤업 선크림](https://mall.pie-up.kr/p/uv-tone-up-sun/): [미백·주름개선·자외선차단 기능성] 가벼운 로션 타입 — 52,000원
 - [엔케이셀 멜라클리닉 크림](https://mall.pie-up.kr/p/mela-cream/): [미백 기능성] 촉촉한 보습 크림 — 53,000원
 - [엔케이 엑티브 딥 클렌저](https://mall.pie-up.kr/p/deep-cleanser/): 개운하고 촉촉하게 마무리되는 클렌저 — 52,000원 / 품절
 - [인퓨젠 방아 티 퀵 카밍 토너](https://mall.pie-up.kr/p/infugen-bangah-toner/): 스킨케어 첫 단계, 시원한 방아 토너 — 32,000원
@@ -18,8 +18,8 @@
 - [기본 피부케어 크리에이터 세트](https://mall.pie-up.kr/p/pack-basic/): 구성: 딥 클렌저 + 트리플 액티브 미스트 + 리본 크림 + AI 2종 — 365,000원
 - [탄력 영양케어 크리에이터 세트](https://mall.pie-up.kr/p/pack-firm/): 구성: 스킨 트렌스포밍 세럼 + 리본 크림 + 트리플 액티브 미스트 + AI 2종 — 365,000원
 - [딥 클렌징 케어 크리에이터 세트](https://mall.pie-up.kr/p/pack-detox/): 구성: 리본 크림 + 딥 클렌저 + 케어 필링젤 + AI 2종 — 365,000원
-- [엔케이셀 멜라클리닉 앰플](https://mall.pie-up.kr/p/mela-ampoule/): [미백 기능성] 고민 부위에 바르는 앰플 — 58,000원
 - [엔케이셀 엑티브 케어 필링젤](https://mall.pie-up.kr/p/peeling-gel/): 고마쥬 타입 필링 젤 — 48,000원
+- [엔케이셀 멜라클리닉 앰플](https://mall.pie-up.kr/p/mela-ampoule/): [미백 기능성] 고민 부위에 바르는 앰플 — 58,000원
 - [각질제거 피부탈각 크리에이터 세트](https://mall.pie-up.kr/p/pack-peel/): 구성: 딥 클렌저 + 케어 필링젤 + 스피큘 앰플 + AI 2종 — 365,000원
 - [룰루뷰 스피큘 500샷 5+1 출시기념팩](https://mall.pie-up.kr/p/spicule-500shot-5plus1/): 5개 값으로 6개 · 출시기념 — 340,000원
 - [라이트 크리에이터 세트](https://mall.pie-up.kr/p/pack-light/): 구성: 케어 필링젤 + 인퓨젠 3종 + AI 2종 — 365,000원
