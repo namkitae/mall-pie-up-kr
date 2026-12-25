@@ -1,6 +1,6 @@
 # 가치 × 파이업 MALL
 
-> 가치부업멘토팀이 운영하는 파이업(pie-up.com) 룰루뷰 제품 안내 MALL. 파이업 공식 사이트가 아니며 판매·결제·배송·환불은 파이업 공식몰에서 진행. 가격·품절은 공식몰을 1시간마다 확인해 반영(마지막 변경 2026-12-25 15:29).
+> 가치부업멘토팀이 운영하는 파이업(pie-up.com) 룰루뷰 제품 안내 MALL. 파이업 공식 사이트가 아니며 판매·결제·배송·환불은 파이업 공식몰에서 진행. 가격·품절은 공식몰을 1시간마다 확인해 반영(마지막 변경 2026-12-25 23:55).
 
 ## 제품
 - [엔케이셀 리본 크림](https://mall.pie-up.kr/p/nkcell-reborn-cream/): 시어버터와 식물성 오일을 담은 묵직한 고영양 크림 — 100,000원
@@ -23,11 +23,11 @@
 - [각질제거 피부탈각 크리에이터 세트](https://mall.pie-up.kr/p/pack-peel/): 구성: 딥 클렌저 + 케어 필링젤 + 스피큘 앰플 + AI 2종 — 365,000원
 - [인퓨젠 방아 티 아이스 소르베 크림](https://mall.pie-up.kr/p/infugen-sorbet-cream/): 사르르 녹는 제형의 마무리 크림 — 38,000원
 - [룰루뷰 바이오 3스텝 마스크팩](https://mall.pie-up.kr/p/bio-3step-mask-pack/): 클렌징·마스크팩·앰플 3단계를 한 장에 — 30,000원
+- [새앙머리 두피케어 출시기념 세트 (1.1세트인정)](https://mall.pie-up.kr/p/saeang-launch-set/): 두피케어 풀세트 14점. 염색약 3개는 6색 중 원하는 색으로 고르세요. — 365,000원
 - [라이트 크리에이터 세트](https://mall.pie-up.kr/p/pack-light/): 구성: 케어 필링젤 + 인퓨젠 3종 + AI 2종 — 365,000원
 - [필링 결케어 크리에이터 세트](https://mall.pie-up.kr/p/pack-renew/): 구성: 케어 필링젤 + 스피큘 앰플 + 리본 크림 + AI 2종 — 365,000원
 - [룰루뷰 스피큘 500샷](https://mall.pie-up.kr/p/spicule-500shot/): 500샷 크리스탈 스피큘 앰플 — 68,000원
 - [인퓨젠 방아 티 쿨 다운 바디 미스트](https://mall.pie-up.kr/p/infugen-cooldown-mist/): 거꾸로도 뿌려지는 바디 미스트 — 36,000원
-- [새앙머리 두피케어 출시기념 세트](https://mall.pie-up.kr/p/saeang-launch-set/): 두피케어 풀세트 14점. 염색약 3개는 6색 중 원하는 색으로 고르세요. — 365,000원
 - [새앙머리 어유미액 탈모샴푸 500ml](https://mall.pie-up.kr/p/saeang-eoyumi-shampoo-500/): 두피 비듬·가려움을 잡아 주는 한방 샴푸 — 35,000원 / 품절
 - [새앙머리 어유미액 탈모샴푸 500ml+60ml 세트](https://mall.pie-up.kr/p/saeang-eoyumi-shampoo-set/): 본품에 휴대용 60ml를 더한 세트 — 43,000원 / 품절
 - [새앙머리 어유미 트리트먼트 500ml](https://mall.pie-up.kr/p/saeang-eoyumi-treatment-500/): 손상된 모발을 지켜 주는 한방 트리트먼트 — 27,000원 / 품절

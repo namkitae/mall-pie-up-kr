@@ -1,6 +1,20 @@
 {
- "as_of": "2026-12-25 15:29",
+ "as_of": "2026-12-25 23:55",
  "products": [
+  {
+   "slug": "saeang-launch-set",
+   "line": "기획 · 14점 · 5종",
+   "name": "새앙머리 두피케어 출시기념 세트 (1.1세트인정)",
+   "sub": "두피케어 풀세트 14점. 염색약 3개는 6색 중 원하는 색으로 고르세요.",
+   "price": 365000,
+   "orig": 370000,
+   "soldout": false,
+   "thumb": "thumb.jpg",
+   "detail": [],
+   "count": 0,
+   "rating": "",
+   "reviews": []
+  },
   {
    "slug": "pack-peel",
    "line": "크리에이터 세트 · 딥 클렌저 + 케어 필링젤 + 스피큘 앰플 + AI 2종",
@@ -1807,20 +1821,6 @@
      "photos": []
     }
    ]
-  },
-  {
-   "slug": "saeang-launch-set",
-   "line": "헤어 · 14점 · 5종",
-   "name": "새앙머리 두피케어 출시기념 세트",
-   "sub": "두피케어 풀세트 14점. 염색약 3개는 6색 중 원하는 색으로 고르세요.",
-   "price": 365000,
-   "orig": 370000,
-   "soldout": false,
-   "thumb": "thumb.jpg",
-   "detail": [],
-   "count": 0,
-   "rating": "",
-   "reviews": []
   },
   {
    "slug": "saeang-eoyumi-shampoo-500",
