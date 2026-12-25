@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-24 20:43",
+ "as_of": "2026-12-25 15:29",
  "products": [
   {
    "slug": "pack-peel",
@@ -36,7 +36,7 @@
    "soldout": false,
    "thumb": "main.jpg",
    "detail": [],
-   "count": 9,
+   "count": 10,
    "rating": "5.0",
    "reviews": [
     {
@@ -86,6 +86,12 @@
      "photos": [
       "261013-4b41ce13af8a.jpg"
      ]
+    },
+    {
+     "n": "김예*",
+     "dt": "2026-12-25",
+     "tx": "임산부이고 민감한편인데도 폼클렌징이나 필링젤모두 괜찮았어요!! 다음엔 기초제품도 사용해봐야겠어요",
+     "photos": []
     },
     {
      "n": "홍지*",
@@ -1801,6 +1807,160 @@
      "photos": []
     }
    ]
+  },
+  {
+   "slug": "saeang-launch-set",
+   "line": "헤어 · 14점 · 5종",
+   "name": "새앙머리 두피케어 출시기념 세트",
+   "sub": "두피케어 풀세트 14점. 염색약 3개는 6색 중 원하는 색으로 고르세요.",
+   "price": 365000,
+   "orig": 370000,
+   "soldout": false,
+   "thumb": "thumb.jpg",
+   "detail": [],
+   "count": 0,
+   "rating": "",
+   "reviews": []
+  },
+  {
+   "slug": "saeang-eoyumi-shampoo-500",
+   "line": "헤어 · 500ml",
+   "name": "새앙머리 어유미액 탈모샴푸 500ml",
+   "sub": "두피 비듬·가려움을 잡아 주는 한방 샴푸",
+   "price": 35000,
+   "orig": 0,
+   "soldout": true,
+   "thumb": "thumb.jpg",
+   "detail": [
+    "d01.jpg",
+    "d02.jpg",
+    "d03.jpg",
+    "d04.jpg",
+    "d05.jpg",
+    "d06.jpg",
+    "d07.jpg",
+    "d08.jpg",
+    "d09.jpg",
+    "d10.jpg",
+    "d11.jpg",
+    "d12.jpg",
+    "d13.jpg",
+    "d14.jpg",
+    "d15.jpg",
+    "d16.jpg",
+    "d17.jpg"
+   ],
+   "count": 0,
+   "rating": "",
+   "reviews": []
+  },
+  {
+   "slug": "saeang-eoyumi-shampoo-set",
+   "line": "헤어 · 500ml + 60ml",
+   "name": "새앙머리 어유미액 탈모샴푸 500ml+60ml 세트",
+   "sub": "본품에 휴대용 60ml를 더한 세트",
+   "price": 43000,
+   "orig": 0,
+   "soldout": true,
+   "thumb": "thumb.jpg",
+   "detail": [
+    "d01.jpg",
+    "d02.jpg",
+    "d03.jpg",
+    "d04.jpg",
+    "d05.jpg",
+    "d06.jpg",
+    "d07.jpg",
+    "d08.jpg",
+    "d09.jpg",
+    "d10.jpg",
+    "d11.jpg",
+    "d12.jpg",
+    "d13.jpg",
+    "d14.jpg",
+    "d15.jpg",
+    "d16.jpg",
+    "d17.jpg"
+   ],
+   "count": 0,
+   "rating": "",
+   "reviews": []
+  },
+  {
+   "slug": "saeang-eoyumi-treatment-500",
+   "line": "헤어 · 500ml",
+   "name": "새앙머리 어유미 트리트먼트 500ml",
+   "sub": "손상된 모발을 지켜 주는 한방 트리트먼트",
+   "price": 27000,
+   "orig": 0,
+   "soldout": true,
+   "thumb": "thumb.jpg",
+   "detail": [
+    "d01.jpg",
+    "d02.jpg",
+    "d03.jpg",
+    "d04.jpg",
+    "d05.jpg",
+    "d06.jpg",
+    "d07.jpg",
+    "d08.jpg",
+    "d09.jpg",
+    "d10.jpg",
+    "d11.jpg",
+    "d12.jpg",
+    "d13.jpg",
+    "d14.jpg",
+    "d15.jpg",
+    "d16.jpg"
+   ],
+   "count": 0,
+   "rating": "",
+   "reviews": []
+  },
+  {
+   "slug": "saeang-boyun-essence-200",
+   "line": "헤어 · 200ml",
+   "name": "새앙머리 한방 보윤 에센스 200ml",
+   "sub": "부드럽고 촉촉한 머릿결로 지켜 주는 한방 에센스",
+   "price": 18000,
+   "orig": 0,
+   "soldout": true,
+   "thumb": "thumb.jpg",
+   "detail": [
+    "d01.jpg",
+    "d02.jpg",
+    "d03.jpg",
+    "d04.jpg",
+    "d05.jpg",
+    "d06.jpg",
+    "d07.jpg",
+    "d08.jpg",
+    "d09.jpg",
+    "d10.jpg",
+    "d11.jpg",
+    "d12.jpg",
+    "d13.jpg",
+    "d14.jpg",
+    "d15.jpg",
+    "d16.jpg"
+   ],
+   "count": 0,
+   "rating": "",
+   "reviews": []
+  },
+  {
+   "slug": "saeang-dabit",
+   "line": "헤어",
+   "name": "새앙머리 다빛 헤어 컬러 크림",
+   "sub": "두피 걱정 없는 저자극 새치 염색. 6가지 색상 중에서 고르세요.",
+   "price": 12000,
+   "orig": 0,
+   "soldout": true,
+   "thumb": "thumb.jpg",
+   "detail": [],
+   "count": 0,
+   "rating": "",
+   "reviews": []
   }
  ]
 }
