@@ -1,6 +1,34 @@
 {
- "as_of": "2026-12-27 00:00",
+ "as_of": "2026-12-29 13:44",
  "products": [
+  {
+   "slug": "sanidoc-cream-4set",
+   "line": "기획 · 150ml x 4",
+   "name": "새니닥 세라파인 바쿠치올 바디크림 4개 세트",
+   "sub": "바쿠치올 바디크림 4개 묶음. 낱개보다 43,000원 싸게.",
+   "price": 149000,
+   "orig": 192000,
+   "soldout": false,
+   "thumb": "thumb.jpg",
+   "detail": [],
+   "count": 0,
+   "rating": "",
+   "reviews": []
+  },
+  {
+   "slug": "sanidoc-wash-3set",
+   "line": "기획 · 500ml x 3",
+   "name": "새니닥 세라파인 포밍 바디워시 3개 세트",
+   "sub": "약산성 포밍 바디워시 3개 묶음. 낱개보다 12,000원 싸게.",
+   "price": 102000,
+   "orig": 114000,
+   "soldout": false,
+   "thumb": "thumb.jpg",
+   "detail": [],
+   "count": 0,
+   "rating": "",
+   "reviews": []
+  },
   {
    "slug": "saeang-launch-set",
    "line": "기획 · 14점 · 5종",
@@ -1849,7 +1877,7 @@
    "sub": "두피 비듬·가려움을 잡아 주는 한방 샴푸",
    "price": 35000,
    "orig": 0,
-   "soldout": true,
+   "soldout": false,
    "thumb": "thumb.jpg",
    "detail": [
     "d01.jpg",
@@ -1978,6 +2006,54 @@
    "soldout": true,
    "thumb": "thumb.jpg",
    "detail": [],
+   "count": 0,
+   "rating": "",
+   "reviews": []
+  },
+  {
+   "slug": "sanidoc-cerafine-body-cream",
+   "line": "새니닥 · 150ml",
+   "name": "새니닥 세라파인 바쿠치올 바디크림 무향 150ml",
+   "sub": "바쿠치올 5,000ppm + 레티놀. 닭살·거친 피부결 집중 케어 바디크림.",
+   "price": 48000,
+   "orig": 58000,
+   "soldout": true,
+   "thumb": "thumb.jpg",
+   "detail": [
+    "d01.jpg",
+    "d02.jpg",
+    "d03.jpg",
+    "d04.jpg",
+    "d05.jpg",
+    "d06.jpg",
+    "d07.jpg",
+    "d08.jpg",
+    "d09.jpg",
+    "d10.jpg",
+    "d11.jpg",
+    "d12.jpg",
+    "d13.jpg",
+    "d14.jpg",
+    "d15.jpg",
+    "d16.jpg",
+    "d17.jpg"
+   ],
+   "count": 0,
+   "rating": "",
+   "reviews": []
+  },
+  {
+   "slug": "sanidoc-cerafine-body-wash",
+   "line": "새니닥 · 500ml",
+   "name": "새니닥 세라파인 포밍 바디워시 500ml",
+   "sub": "피부 장벽과 비슷한 약산성 포밍 바디워시. 3종 히알루론산 · 무향 · 저자극.",
+   "price": 38000,
+   "orig": 0,
+   "soldout": true,
+   "thumb": "thumb.jpg",
+   "detail": [
+    "d01.jpg"
+   ],
    "count": 0,
    "rating": "",
    "reviews": []
