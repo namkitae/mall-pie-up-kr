@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-29 13:44",
+ "as_of": "2026-12-29 22:44",
  "products": [
   {
    "slug": "sanidoc-cream-4set",
@@ -1909,7 +1909,7 @@
    "sub": "본품에 휴대용 60ml를 더한 세트",
    "price": 43000,
    "orig": 0,
-   "soldout": true,
+   "soldout": false,
    "thumb": "thumb.jpg",
    "detail": [
     "d01.jpg",
@@ -1941,7 +1941,7 @@
    "sub": "손상된 모발을 지켜 주는 한방 트리트먼트",
    "price": 27000,
    "orig": 0,
-   "soldout": true,
+   "soldout": false,
    "thumb": "thumb.jpg",
    "detail": [
     "d01.jpg",
@@ -1972,7 +1972,7 @@
    "sub": "부드럽고 촉촉한 머릿결로 지켜 주는 한방 에센스",
    "price": 18000,
    "orig": 0,
-   "soldout": true,
+   "soldout": false,
    "thumb": "thumb.jpg",
    "detail": [
     "d01.jpg",
@@ -2003,7 +2003,7 @@
    "sub": "두피 걱정 없는 저자극 새치 염색. 6가지 색상 중에서 고르세요.",
    "price": 12000,
    "orig": 0,
-   "soldout": true,
+   "soldout": false,
    "thumb": "thumb.jpg",
    "detail": [],
    "count": 0,
@@ -2017,7 +2017,7 @@
    "sub": "바쿠치올 5,000ppm + 레티놀. 닭살·거친 피부결 집중 케어 바디크림.",
    "price": 48000,
    "orig": 58000,
-   "soldout": true,
+   "soldout": false,
    "thumb": "thumb.jpg",
    "detail": [
     "d01.jpg",
@@ -2049,7 +2049,7 @@
    "sub": "피부 장벽과 비슷한 약산성 포밍 바디워시. 3종 히알루론산 · 무향 · 저자극.",
    "price": 38000,
    "orig": 0,
-   "soldout": true,
+   "soldout": false,
    "thumb": "thumb.jpg",
    "detail": [
     "d01.jpg"
