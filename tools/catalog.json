@@ -1,5 +1,5 @@
 {
- "as_of": "2027-01-02 05:05",
+ "as_of": "2027-01-02 16:54",
  "products": [
   {
    "slug": "sanidoc-cream-4set",
@@ -260,9 +260,16 @@
    "detail": [
     "d01_1203.jpg"
    ],
-   "count": 0,
-   "rating": "",
-   "reviews": []
+   "count": 1,
+   "rating": "5.0",
+   "reviews": [
+    {
+     "n": "이미*",
+     "dt": "2027-01-02",
+     "tx": "얼굴에 얼음 올려 놓은 것 처럼 시원하고 좋아요",
+     "photos": []
+    }
+   ]
   },
   {
    "slug": "pack-renew",
